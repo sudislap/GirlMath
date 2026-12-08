@@ -7,7 +7,7 @@ Kişisel Finans Takip Sistemi
 
 
 ## Makine Öğrenmesi
-Random Forrest ve LightGBM birlikte kullandım (ensemble) verilerdeki doğruluk oranını bu 2 modelden %50-%50 alıp ortlamasını kullanarak sağladım, Gemini'ın ürettiği sentetik verilerin %80'nini öğrenim %20'sini test verisi olarak kullandım ve böylelikle ay sonunda kalacak bütçeyi (T. Ay sonu Gider - T. Kalan Bakiye) tahmin ettik. 
+Random Forest ve LightGBM birlikte kullandım (ensemble) verilerdeki doğruluk oranını bu 2 modelden %50-%50 alıp ortlamasını kullanarak sağladım, Gemini'ın ürettiği sentetik verilerin %80'nini öğrenim %20'sini test verisi olarak kullandım ve böylelikle ay sonunda kalacak bütçeyi (T. Ay sonu Gider - T. Kalan Bakiye) tahmin ettik. 
 
 
 ## Kullanılan Teknolojiler
