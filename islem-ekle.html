@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>GirlMath</title>
+    <link rel="stylesheet" type="text/css" href="cssstyles/stilim.css">
+</head>
+<body data-sayfa="islem">
+<div class="sayfa">
+
+    <p class="logo" style="font-family: 'Bauhaus 93', Georgia, serif">GirlMath</p>
+    <p class="geri" style="text-decoration: underline"><a href="index.html">Ana sayfaya dön</a> &nbsp;·&nbsp; <a href="#" id="cikisBtn">Çıkış</a></p>
+    <div class="ust">
+        <div>
+            <h1>İşlem Ekle</h1>
+            <p class="alt-yazi">Gelir, gider ve birikim hareketlerini kaydet</p>
+        </div>
+    </div>
+
+    <div class="sayfa-ikili">
+
+        <!-- SOL: YENİ İŞLEM FORMU -->
+        <div class="kart">
+            <h3 style="margin-bottom:16px">Yeni işlem</h3>
+            <form action="#" id="islemFormu">
+
+                <!-- İşlem türü: başlığa tıklayınca altındaki maddeler açılır -->
+                <fieldset>
+                    <legend>İşlem türü</legend>
+                <details class="tur-grup">
+                    <summary>Gelir ▾</summary>
+                    <div class="secenekler">
+                        <div class="secenek"><input type="radio" id="g0" name="madde" value="Maaş"><label for="g0">Maaş</label></div>
+                        <div class="secenek"><input type="radio" id="g1" name="madde" value="Ek gelir"><label for="g1">Ek gelir</label></div>
+                        <div class="secenek"><input type="radio" id="g2" name="madde" value="Harçlık / burs"><label for="g2">Harçlık / burs</label></div>
+                        <div class="secenek"><input type="radio" id="g3" name="madde" value="Prim / ikramiye"><label for="g3">Prim / ikramiye</label></div>
+                        <div class="secenek"><input type="radio" id="g4" name="madde" value="Kira geliri"><label for="g4">Kira geliri</label></div>
+                        <div class="secenek"><input type="radio" id="g5" name="madde" value="Diğer"><label for="g5">Diğer</label></div>
+                    </div>
+                </details>
+                <details class="tur-grup" close>
+                    <summary>Gider ▾</summary>
+                    <div class="secenekler">
+                        <div class="secenek"><input type="radio" id="d0" name="madde" value="Mutfak Masrafları" checked><label for="d0">Mutfak Masrafları</label></div>
+                        <div class="secenek"><input type="radio" id="d1" name="madde" value="Kira ve faturalar"><label for="d1">Kira ve faturalar</label></div>
+                        <div class="secenek"><input type="radio" id="d2" name="madde" value="Ulaşım"><label for="d2">Ulaşım</label></div>
+                        <div class="secenek"><input type="radio" id="d5" name="madde" value="Kişisel ihtiyaçlar"><label for="d5">Kişisel ihtiyaçlar</label></div>
+                        <div class="secenek"><input type="radio" id="d6" name="madde" value="Sağlık"><label for="d6">Sağlık</label></div>
+                        <div class="secenek"><input type="radio" id="d7" name="madde" value="Eğlence ve hobi"><label for="d7">Eğlence ve hobi</label></div>
+                        <div class="secenek"><input type="radio" id="d8" name="madde" value="Diğer"><label for="d8">Diğer</label></div>
+                    </div>
+                </details>
+                <details class="tur-grup">
+                    <summary>Birikim ▾</summary>
+                    <div class="secenekler">
+                        <div class="secenek"><input type="radio" id="b0" name="madde" value="Altın"><label for="b0">Altın</label></div>
+                        <div class="secenek"><input type="radio" id="b1" name="madde" value="Gümüş"><label for="b1">Gümüş</label></div>
+                        <div class="secenek"><input type="radio" id="b2" name="madde" value="Döviz · Dolar"><label for="b2">Döviz · Dolar</label></div>
+                        <div class="secenek"><input type="radio" id="b3" name="madde" value="Döviz · Euro"><label for="b3">Döviz · Euro</label></div>
+                        <div class="secenek"><input type="radio" id="b4" name="madde" value="Nakit"><label for="b4">Nakit</label></div>
+                    </div>
+                </details>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Tutar ve tarih</legend>
+                    <div class="satir" style="margin-bottom:0">
+                        <div class="alan"><label class="etiket-b" for="tutar">Tutar</label><input class="girdi" type="number" id="tutar" name="tutar" placeholder="Örn. 1250"></div>
+                        <div class="alan"><label class="etiket-b" for="birim">Para birimi</label><select class="girdi" id="birim" name="birim"><option>TL</option><option>Dolar</option><option>Euro</option><option>Gram altın</option><option>Gram gümüş</option></select></div>
+                        <div class="alan"><label class="etiket-b" for="tarih">Tarih</label><input class="girdi" type="date" id="tarih" name="tarih"></div>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Hesap ve açıklama</legend>
+                    <div class="satir">
+                        <div class="alan"><label class="etiket-b" for="hesap">Hesap</label><select class="girdi" id="hesap" name="hesap"><option>Nakit</option><option>Banka hesabı</option><option>Kredi kartı</option><option>Yatırım hesabı</option></select></div>
+                    </div>
+                    <label class="etiket-b" for="not">Açıklama</label>
+                    <textarea class="girdi" id="not" name="not" rows="3" placeholder="Para nereye gitti, ne için harcandı?"></textarea>
+                    <!-- Kutu işaretlenince altındaki gün alanı açılır -->
+                    <div class="tekrar-kutu">
+                        <input type="checkbox" id="tekrar" name="tekrar">
+                        <label for="tekrar">Her ay tekrarla (kira, fatura, maaş gibi)</label>
+                        <div class="tekrar-alan">
+                            <label class="etiket-b" for="gun">Ayın kaçında? (isteğe bağlı)</label>
+                            <input class="girdi" type="number" id="gun" name="gun" min="1" max="32" placeholder="Örn. 8">
+                        </div>
+                    </div>
+                </fieldset>
+
+
+                <p class="mesaj" id="formMesaj"></p>
+                <div class="butonlar">
+                    <button class="kaydet" type="submit" style="background:#e99bb5">Kaydet</button>
+                    <button class="temizle" type="reset">Temizle</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- SAĞ: SON İŞLEMLER -->
+        <div class="kart">
+            <h3 style="margin-bottom:12px">Son işlemler</h3>
+            <table id="sonTablo"></table>
+        </div>
+
+    </div>
+</div>
+<script src="js/uygulama.js"></script>
+</body>
+</html>

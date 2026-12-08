@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>GirlMath</title>
+    <!-- Harici CSS dosyası: tüm renkler ve düzen cssstyles/stilim.css içinde -->
+    <link rel="stylesheet" type="text/css" href="cssstyles/stilim.css">
+</head>
+<body data-sayfa="ana">
+<div class="sayfa">
+
+    <!-- ÜST KISIM: logo, işlem ekle butonu, uyarılar -->
+    <div class="ust">
+        <div>
+            <p class="logo" style="font-family: 'Bauhaus 93', Georgia, serif">GirlMath</p>
+        </div>
+        <div class="ust-sag">
+            <span class="kullanici" id="kullaniciAdi"></span>
+            <a class="buton" href="islem-ekle.html">+ İşlem ekle</a>
+            <a class="cikis" href="#" id="cikisBtn">Çıkış</a>
+        </div>
+    </div>
+
+    <!-- TOPLAM BİRİKİM: tıklayınca detaylar açılır/kapanır -->
+    <details class="birikim" close>
+        <summary>
+            <span>
+                <span class="etiket">Toplam Birikim</span>
+                <span class="tutar" id="bTutar"></span>
+            </span>
+            <span>Detaylar ▾</span>
+        </summary>
+        <p class="artis" id="bArtis"></p>
+        <div class="kutular" id="bKutular"></div>
+    </details>
+
+    <!-- GELİR VE GİDER ÖZETİ -->
+    <div class="iki-kart">
+        <div class="kart">
+            <p class="kucuk">Toplam Gelir</p>
+            <h2 class="ozet-rakam" id="gelirTutar"></h2>
+            <p id="gelirDegisim"></p>
+        </div>
+        <div class="kart">
+            <p class="kucuk">Toplam Gider</p>
+            <h2 class="ozet-rakam" id="giderTutar"></h2>
+            <p id="giderDegisim"></p>
+        </div>
+    </div>
+
+
+    <!-- SON İŞLEMLER ÖZETİ (İşlem ekle sayfasıyla canlı senkronize) -->
+    <div class="kart" style="margin-bottom: 20px;">
+        <div class="kart-baslik">
+            <h3>Son işlemler</h3>
+            <a class="kucuk" href="islem-ekle.html" style="text-decoration: underline; margin-bottom: 0;">Tümünü gör / Yeni ekle →</a>
+        </div>
+        <p class="kucuk">Eklediğin son gelir, gider ve birikim hareketleri</p>
+        <table id="anaSonIslemlerTablo"></table>
+    </div>
+
+    <!-- AYLIK GELİR - GİDER GRAFİĞİ VE KATEGORİLER -->
+    <div class="iki-kart">
+        <div class="kart">
+            <h3>Aylık Gelir – Gider</h3>
+            <p class="kucuk">Son 6 ay · <span class="mor-yazi">■ Gelir</span> <span class="pembe-yazi">■ Gider</span></p>
+            <div class="grafik">
+                <div class="cizgi" style="top:0"></div>
+                <div class="cizgi" style="top:95px"></div>
+                <div class="sutunlar" id="aySutunlar"></div>
+            </div>
+            <div class="aylar" id="ayEtiket"></div>
+            <p class="not-kutu">Aylık Güncel Fark: <strong id="aylikFark"></strong> Artı Para</p>
+        </div>
+        <div class="kart">
+            <h3>Harcama Kategorileri</h3>
+            <div id="kategoriListe"></div>
+        </div>
+    </div>
+
+    <!-- BİRİKİM DAĞILIMI VE AY SONU TAHMİNİ -->
+    <div class="iki-kart">
+        <div class="kart">
+            <h3>Birikim Dağılımı</h3>
+            <p class="kucuk">Hangi türden ne kadar birikiminiz var</p>
+            <div id="dagilimListe"></div>
+        </div>
+        <div class="kart">
+            <h3>Ay Sonu Tahmini</h3>
+            <p class="kucuk">harcama hızına göre bütçenizi yorumluyoruz</p>
+            <div class="ozet-ikili">
+                <div class="ozet-kutu acik-pembe"><div class="ad">Tahmini ay sonu gider</div><div class="rakam kirmizi-yazi" style="font-size:22px" id="tGider"></div></div>
+                <div class="ozet-kutu acik-yesil"><div class="ad">Tahmini kalan bakiye</div><div class="rakam yesil-yazi" style="font-size:22px" id="tKalan"></div></div>
+            </div>
+            <p class="kucuk" style="margin-bottom:6px"><strong>Yaklaşan rutin ödemeler</strong></p>
+            <table id="tahminTablo"></table>
+        </div>
+    </div>
+
+</div>
+<script src="js/uygulama.js"></script>
+</body>
+</html>

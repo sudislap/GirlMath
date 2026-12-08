@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>GirlMath</title>
+    <link rel="stylesheet" type="text/css" href="cssstyles/stilim.css">
+</head>
+<body data-sayfa="giris">
+<div class="sayfa">
+    <div class="giris-kutu">
+
+        <p class="logo" style="font-family: 'Bauhaus 93', Georgia, serif; font-size: 36px; text-align: center; margin-bottom: 20px">GirlMath</p>
+
+        <div class="kart">
+
+            <!-- GİRİŞ FORMU -->
+            <form action="#" id="girisFormu">
+                <fieldset>
+                    <legend>Giriş Yap</legend>
+                <div style="margin-bottom:14px">
+                    <label class="etiket-b" for="gKullanici">Kullanıcı adı</label>
+                    <input class="girdi" type="email" id="gKullanici" name="gKullanici" autocomplete="username">
+                </div>
+                <div style="margin-bottom:14px">
+                    <label class="etiket-b" for="gSifre">Şifre</label>
+                    <input class="girdi" type="password" id="gSifre" name="gSifre" autocomplete="current-password">
+                </div>
+                <p class="mesaj" id="girisMesaj"></p>
+                <button class="kaydet tam" type="submit" style="background:#e99bb5">Giriş yap</button>
+                </fieldset>
+            </form>
+
+
+            <div class="giris-ayrac"></div>
+
+            <!-- KAYIT FORMU -->
+            <details class="kayit-bolumu">
+                <summary style="cursor: pointer; font-size: 14px; font-weight: 500; margin-bottom: 12px;">
+                    Hesabın yok mu? Yeni bir hesap oluştur
+                </summary>
+
+                <fieldset id="giris">
+                    <legend>Kayıt Ol</legend>
+                    <form id="kayitFormu">
+                        <div style="margin-bottom:14px">
+                            <label class="etiket-b" for="kAd">Ad</label>
+                            <input class="girdi" type="text" id="kAd" name="kAd" placeholder="Adınız" autocomplete="given-name" required>
+                        </div>
+                        <div style="margin-bottom:14px">
+                            <label class="etiket-b" for="kSoyad">Soyad</label>
+                            <input class="girdi" type="text" id="kSoyad" name="kSoyad" placeholder="Soyadınız" autocomplete="family-name" required>
+                        </div>
+                        <div style="margin-bottom:14px">
+                            <label class="etiket-b" for="kKullanici">E-posta</label>
+                            <input class="girdi" type="email" id="kKullanici" name="kKullanici" placeholder="xxx@gmail.com" autocomplete="off" required>
+                        </div>
+                        <div style="margin-bottom:14px">
+                            <label class="etiket-b" for="kSifre">Şifre</label>
+                            <input class="girdi" type="password" id="kSifre" name="kSifre" placeholder="En az 4 karakter" autocomplete="new-password" required>
+                        </div>
+                        <p class="mesaj" id="kayitMesaj"></p>
+                        <button class="temizle tam" type="submit" style="background:#e99bb5 ">Kayıt ol</button>
+                    </form>
+                </fieldset>
+            </details>
+        </div>
+
+        <!-- Demo sırasında verileri başa döndürmek için -->
+        <p class="giris-not"><a href="#" id="sifirlaBtn">Demo verilerini sıfırla</a></p>
+
+    </div>
+</div>
+<script src="js/uygulama.js"></script>
+</body>
+</html>
