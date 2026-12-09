@@ -21,7 +21,7 @@ HTML, CSS, JavaScript, Python
 pip install fastapi uvicorn pydantic numpy pandas scikit-learn lightgbm
 
 *(Komutu IDE'nin terminalinden veya PowerShell/CMD üzerinden `app.py` dosyasının olduğu klasörde çalıştırabilirsiniz.)*
-```
+```bash
 uvicorn app:app --reload
 
 
